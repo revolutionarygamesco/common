@@ -24,8 +24,8 @@ if (isString(x)) console.log(x)
 
 ## Constants
 
-* [Alphanumeric Characters](https://github.com/revolutionarygamesco/common/wiki/alphanumeric)
-* [Time](https://github.com/revolutionarygamesco/common/wiki/time)
+* [Alphanumeric characters](https://github.com/revolutionarygamesco/common/wiki/Alphanumeric)
+* [Time](https://github.com/revolutionarygamesco/common/wiki/Time)
 
 ## Methods
 
@@ -113,6 +113,7 @@ if (isString(x)) console.log(x)
 * [dedupe](https://github.com/revolutionarygamesco/common/wiki/dedupe)
 * [getObjectRecord](https://github.com/revolutionarygamesco/common/wiki/getObjectRecord)
 * [getNestedValue](https://github.com/revolutionarygamesco/common/wiki/getNestedValue)
+* [isUUID](https://github.com/revolutionarygamesco/common/wiki/isUUID)
 * [loadYaml](https://github.com/revolutionarygamesco/common/wiki/loadYaml)
 * [makeEnum](https://github.com/revolutionarygamesco/common/wiki/makeEnum)
 * [retryUntil](https://github.com/revolutionarygamesco/common/wiki/retryUntil)

@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.5.2] - 2026-12-05
+### Added
+- [isUUID](https://github.com/revolutionarygamesco/common/wiki/isUUID)
+
 ## [1.5.1] - 2026-11-20
 ### Added
 - [Time constants](https://github.com/revolutionarygamesco/common/wiki/time)
