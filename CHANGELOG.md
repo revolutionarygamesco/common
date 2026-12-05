@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.5.3] - 2026-12-05
+### Fixed
+- Export for `isUUID`
+
 ## [1.5.2] - 2026-12-05
 ### Added
 - [isUUID](https://github.com/revolutionarygamesco/common/wiki/isUUID)
