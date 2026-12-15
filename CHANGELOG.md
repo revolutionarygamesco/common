@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.6.0] - 2026-12-14
+### Added
+- [trimmedSplit](https://github.com/revolutionarygamesco/common/wiki/trimmedSplit)
+### Removed
+- `stockArray`. Use `Array(x).fill(y)` instead.
+
 ## [1.5.3] - 2026-12-05
 ### Fixed
 - Export for `isUUID`
