@@ -65,7 +65,6 @@ export * from './time/interval.ts'
 
 export * from './bounds.ts'
 export * from './enum.ts'
-export * from './stock.ts'
 export * from './dedupe.ts'
 export * from './nested.ts'
 export * from './object-record.ts'
