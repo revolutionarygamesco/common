@@ -63,6 +63,8 @@ export * from './strings/unescape-pointer.ts'
 
 export * from './time/interval.ts'
 
+export * from './urls/params-add.ts'
+
 export * from './bounds.ts'
 export * from './enum.ts'
 export * from './dedupe.ts'
