@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.6.2] - 2026-12-15
+### Fixed
+- Export for `addParams` and `removeParams`
+
 ## [1.6.1] - 2026-12-15
 ### Added
 - [addParams](https://github.com/revolutionarygamesco/common/wiki/addParams)

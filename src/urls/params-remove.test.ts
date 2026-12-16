@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import removeParams from './params-remove.ts'
+import { removeParams } from './params-remove.ts'
 
 describe('removeParams', () => {
   it('removes the specified parameters', () => {

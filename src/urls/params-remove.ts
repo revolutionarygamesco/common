@@ -1,4 +1,4 @@
-const removeParams = (
+export const removeParams = (
   url: URL | string,
   keys: string[]
 ): URL => {
@@ -8,5 +8,3 @@ const removeParams = (
   }
   return u
 }
-
-export default removeParams

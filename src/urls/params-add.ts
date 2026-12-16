@@ -1,4 +1,4 @@
-const addParams = (
+export const addParams = (
   base: URL | string,
   params: URLSearchParams | string
 ): URL => {
@@ -11,5 +11,3 @@ const addParams = (
 
   return b
 }
-
-export default addParams

@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import addParams from './params-add.ts'
+import { addParams } from './params-add.ts'
 
 describe('addParams', () => {
   const base: Record<string, string | URL> = { str: 'https://test.com/path?a=1' }
