@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.6.1] - 2026-12-15
+### Added
+- [addParams](https://github.com/revolutionarygamesco/common/wiki/addParams)
+- [removeParams](https://github.com/revolutionarygamesco/common/wiki/removeParams)
+
 ## [1.6.0] - 2026-12-14
 ### Added
 - [trimmedSplit](https://github.com/revolutionarygamesco/common/wiki/trimmedSplit)

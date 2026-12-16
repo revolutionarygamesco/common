@@ -102,6 +102,10 @@ if (isString(x)) console.log(x)
 ### Time
 * [intervalToMs](https://github.com/revolutionarygamesco/common/wiki/intervalToMs)
 
+### URLs
+- [addParams](https://github.com/revolutionarygamesco/common/wiki/addParams)
+- [removeParams](https://github.com/revolutionarygamesco/common/wiki/removeParams)
+
 ### Testing methods
 
 * [getPrimitivesExcept](https://github.com/revolutionarygamesco/common/wiki/getPrimitivesExcept)
