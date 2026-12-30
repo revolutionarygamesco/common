@@ -40,6 +40,7 @@ export * from './randomizers/chance.ts'
 export * from './randomizers/between.ts'
 export * from './randomizers/el.ts'
 export * from './randomizers/shuffle.ts'
+export * from './randomizers/str.ts'
 export * from './randomizers/variation.ts'
 
 export * from './strings/camelize.ts'
