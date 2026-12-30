@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.6.3] - 2026-12-31
+### Added
+- [generateRandomString](https://github.com/revolutionarygamesco/common/wiki/generateRandomString)
+
 ## [1.6.2] - 2026-12-15
 ### Fixed
 - Export for `addParams` and `removeParams`
