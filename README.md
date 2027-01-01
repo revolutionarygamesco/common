@@ -72,7 +72,6 @@ if (isString(x)) console.log(x)
 ### Randomizers
 
 * [chance](https://github.com/revolutionarygamesco/common/wiki/chance)
-* [random](https://github.com/revolutionarygamesco/common/wiki/random)
 * [selectRandomBetween](https://github.com/revolutionarygamesco/common/wiki/selectRandomBetween)
 * [selectRandomElement](https://github.com/revolutionarygamesco/common/wiki/selectRandomElement)
 * [selectRandomBand](https://github.com/revolutionarygamesco/common/wiki/selectRandomBand)

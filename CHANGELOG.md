@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.6.5] - 2027-01-01
+### Removed
+- `random`. It’s overkill for our uses here. The speed of [Math.random](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math/random) is much more useful for the things we’re doing.
+
 ## [1.6.4] - 2027-01-01
 ### Added
 - [random](https://github.com/revolutionarygamesco/common/wiki/random)
