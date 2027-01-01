@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.6.4] - 2027-01-01
+### Added
+- [random](https://github.com/revolutionarygamesco/common/wiki/random)
+
+### Fixed
+- [selectRandomBetween](https://github.com/revolutionarygamesco/common/wiki/selectRandomBetween)
+  now uses [random](https://github.com/revolutionarygamesco/common/wiki/random)
+  for stronger randomness.
+
+### Removed
+- `generateRandomString`. You should use [crypto-random-string](https://www.npmjs.com/package/crypto-random-string) instead.
+
 ## [1.6.3] - 2026-12-31
 ### Added
 - [generateRandomString](https://github.com/revolutionarygamesco/common/wiki/generateRandomString)
