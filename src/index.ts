@@ -39,7 +39,6 @@ export * from './randomizers/band.ts'
 export * from './randomizers/chance.ts'
 export * from './randomizers/between.ts'
 export * from './randomizers/el.ts'
-export * from './randomizers/number.ts'
 export * from './randomizers/shuffle.ts'
 export * from './randomizers/variation.ts'
 
